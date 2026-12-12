@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Clear Claim Dental provides dental billing and revenue cycle support for U.S. dental practices, including insurance verification, claim submission, denial follow-up and accounts receivable.">
+<meta name="theme-color" content="#0b1d30"><title>Clear Claim Dental | Dental Billing & RCM Support</title>
+<style>
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap');
+:root{--navy:#0b1d30;--navy2:#12334a;--teal:#16877f;--teal2:#24a69a;--mint:#e6f4f0;--ink:#182f40;--muted:#627581;--line:#dce7e8;--paper:#f5f8f8;--white:#fff;--gold:#c6a66a;--shadow:0 24px 70px rgba(7,31,48,.13)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;color:var(--ink);font-family:"DM Sans",sans-serif;line-height:1.65;background:#fff}a{color:inherit;text-decoration:none}button,input,select,textarea{font:inherit}.wrap{width:min(1160px,calc(100% - 44px));margin:auto}
+.topline{background:var(--navy);color:#d6e3e8;font-size:11px;padding:9px 0}.topline .wrap{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}.topline a:hover{color:#fff}
+header{height:82px;position:sticky;top:0;z-index:20;background:rgba(255,255,255,.94);backdrop-filter:blur(16px);border-bottom:1px solid #e8eeee}
+nav{height:100%;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{display:flex;align-items:center;gap:11px;font:800 16px Manrope;color:var(--navy);letter-spacing:.04em}.brand small{display:block;color:var(--teal);font:700 9px "DM Sans";letter-spacing:.19em;margin-top:3px}.brand-mark{width:43px;height:43px;border-radius:13px;background:var(--navy);display:grid;place-items:center;color:#fff}.brand-mark svg{width:25px}
+.navlinks{display:flex;gap:26px;align-items:center;font-size:12px;font-weight:700;color:#526873}.navlinks a:hover,.navlinks a.active{color:var(--teal)}.nav-actions{display:flex;gap:9px;align-items:center}.menu{display:none;border:0;background:none;font-size:25px;color:var(--navy)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:13px 19px;border-radius:8px;border:1px solid transparent;font-size:12px;font-weight:800;cursor:pointer;transition:.22s}.btn-primary{background:var(--teal);color:#fff;box-shadow:0 9px 24px #16877f2b}.btn-primary:hover{background:#106f69;transform:translateY(-2px)}.btn-light{background:#fff;color:var(--navy);border-color:#d8e3e3}.btn-light:hover{border-color:var(--teal);color:var(--teal)}.btn-dark{background:var(--navy);color:#fff}.btn-dark:hover{background:#17415a}
+.eyebrow{display:inline-flex;align-items:center;gap:9px;color:var(--teal);font-size:10px;letter-spacing:.17em;text-transform:uppercase;font-weight:800}.eyebrow:before{content:"";height:1px;width:24px;background:currentColor}
+h1,h2,h3{font-family:Manrope,sans-serif;color:var(--navy);line-height:1.12;margin:0}h1{font-size:clamp(43px,5.7vw,69px);letter-spacing:-.055em}h2{font-size:clamp(31px,4vw,45px);letter-spacing:-.045em}h3{font-size:19px;letter-spacing:-.02em}
+p{margin:0;color:var(--muted)}.lead{font-size:16px;line-height:1.85;max-width:610px;margin:22px 0 28px}
+.hero{padding:78px 0 76px;background:radial-gradient(circle at 78% 35%,#d8eee8 0,transparent 27%),linear-gradient(120deg,#f0f7f5,#fff 65%);overflow:hidden}
+.hero-grid{display:grid;grid-template-columns:1.03fr .97fr;align-items:center;gap:45px}.hero-slide{display:none;animation:slidein .65s ease both}.hero-slide.active{display:block}@keyframes slidein{from{opacity:0;transform:translateY(17px)}to{opacity:1;transform:none}}h1 span{color:var(--teal)}.hero-buttons{display:flex;gap:11px;flex-wrap:wrap}.dots{display:flex;gap:8px;margin-top:25px}.dots button{width:22px;height:5px;padding:0;border:0;border-radius:8px;background:#c8d8d6;cursor:pointer}.dots button.active{width:42px;background:var(--teal)}
+.hero-proof{display:flex;gap:10px;align-items:center;margin-top:25px;font-size:11px;color:#74858c}.proof-dot{width:6px;height:6px;background:var(--teal);border-radius:50%}
+.hero-art{position:relative;min-height:440px;display:grid;place-items:center}.art-glow{position:absolute;inset:6% 1% 3% 8%;background:linear-gradient(145deg,#d4eee6,#edf6f3);border-radius:34px;transform:rotate(2deg);animation:glow 8s ease-in-out infinite alternate}@keyframes glow{to{transform:rotate(-2deg) scale(1.025)}}
+.dashboard{position:relative;width:90%;padding:26px;border-radius:19px;background:#fff;border:1px solid #e4ecea;box-shadow:var(--shadow);animation:float 6s ease-in-out infinite}@keyframes float{50%{transform:translateY(-9px)}}
+.dash-head{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--line);padding-bottom:17px;font:800 13px Manrope;color:var(--navy)}.status{font:700 9px "DM Sans";color:#188b79;background:#e4f5ef;border-radius:20px;padding:6px 9px}.dash-title{font-size:10px;color:#87979e;margin-top:21px}.dash-big{font:800 29px Manrope;color:var(--navy);margin:3px 0}.dash-caption{font-size:10px;color:var(--teal)}.chart{height:112px;display:flex;align-items:end;gap:9px;border-bottom:1px solid var(--line);padding-top:15px}.chart i{flex:1;border-radius:5px 5px 0 0;background:linear-gradient(#37b5a4,#d1eee5)}.dash-foot{display:flex;justify-content:space-between;color:#82929a;font-size:9px;margin-top:13px}.float-note{position:absolute;left:-3%;bottom:9%;background:#fff;padding:14px 18px;border-radius:12px;box-shadow:0 13px 35px #0b1d3020;font-size:10px;color:#72828a}.float-note b{display:block;color:var(--navy);font-size:13px}
+.trustbar{padding:22px 0;border-block:1px solid var(--line)}.trustbar .wrap{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap;align-items:center}.trust-label{font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:#89979d;font-weight:800}.trust-item{font:700 11px Manrope;color:#536b75}.trust-item:before{content:"✓";color:var(--teal);margin-right:8px}
+section.section{padding:91px 0}.soft{background:var(--paper)}.section-head{max-width:690px;margin-bottom:39px}.section-head h2{margin:14px 0}.section-head p{font-size:14px;line-height:1.85}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}.service-card,.result-card,.faq-card{border:1px solid var(--line);border-radius:14px;background:#fff;padding:26px;transition:.3s}.service-card:hover,.result-card:hover{transform:translateY(-7px);box-shadow:0 18px 45px #0b1d3010;border-color:#c5dfd8}.service-icon{height:44px;width:44px;border-radius:12px;background:var(--mint);display:grid;place-items:center;color:var(--teal);font-size:19px;margin-bottom:20px}.service-card h3{margin-bottom:10px}.service-card p,.result-card p{font-size:12px;line-height:1.8}.service-card ul{padding-left:17px;margin:14px 0 0;color:#637781;font-size:11px;line-height:1.9}
+.split{display:grid;grid-template-columns:.92fr 1.08fr;gap:68px;align-items:center}.dark-panel{background:linear-gradient(145deg,var(--navy),#17435a);padding:38px;border-radius:18px;color:#d8e5e9;position:relative;overflow:hidden}.dark-panel:after{content:"";position:absolute;width:260px;height:260px;border:1px solid #ffffff20;border-radius:50%;right:-100px;bottom:-120px;box-shadow:0 0 0 30px #ffffff08,0 0 0 60px #ffffff05}.dark-panel h3{color:#fff;font-size:28px;margin:16px 0}.dark-panel p{color:#c1d1d7;font-size:13px;line-height:1.9}.ticks{display:grid;grid-template-columns:1fr 1fr;gap:13px;margin-top:23px}.ticks span{font-size:11px;color:#eff8f5}.ticks b{color:#70d1bd;margin-right:7px}.copy h2{margin:14px 0}.copy p{font-size:13px;line-height:1.95;margin:13px 0}
+.process{counter-reset:step}.process-card{border-top:1px solid #cbd9d8;padding:20px 15px 0 0}.process-card .num{font:800 11px Manrope;letter-spacing:.13em;color:var(--teal)}.process-card h3{margin:13px 0 9px}.process-card p{font-size:12px;line-height:1.85}
+.result-card .num{font:800 11px Manrope;color:var(--teal);letter-spacing:.12em}.result-card h3{margin:15px 0 9px}.result-card small{display:block;margin-top:17px;color:var(--teal);font-size:10px;font-weight:700}.disclaimer{background:#eff6f4;border-left:3px solid var(--teal);padding:16px 19px;margin-top:18px;font-size:11px;color:#61747c;line-height:1.8}
+.testimonial-note{background:#f6f8f9;border:1px dashed #cbd9dc;border-radius:13px;padding:22px;font-size:12px;color:#657781}
+.cta-band{background:var(--navy);padding:72px 0;position:relative;overflow:hidden}.cta-band:after{content:"";position:absolute;width:390px;height:390px;border:1px solid #ffffff18;border-radius:50%;right:-90px;top:-210px;box-shadow:0 0 0 45px #ffffff06,0 0 0 90px #ffffff04}.cta-inner{position:relative;z-index:1;display:flex;justify-content:space-between;align-items:center;gap:35px}.cta-inner h2{color:#fff;max-width:670px}.cta-inner p{color:#c0d1d7;margin-top:13px;font-size:13px}
+.contact-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:60px}.contact-grid h2{margin:14px 0}.contact-grid>div>p{font-size:13px;line-height:1.9;margin:13px 0}.contact-links{display:grid;gap:12px;margin-top:23px}.contact-link{display:flex;align-items:center;gap:12px;border:1px solid var(--line);border-radius:10px;padding:13px 15px}.contact-link .bubble{height:36px;width:36px;display:grid;place-items:center;background:var(--mint);border-radius:10px;color:var(--teal)}.contact-link small{display:block;font-size:9px;color:#87969c}.contact-link b{font-size:12px;color:var(--navy);overflow-wrap:anywhere}
+form{padding:28px;background:#fff;border:1px solid var(--line);border-radius:15px;box-shadow:0 12px 35px #0b1d3008}.fields{display:grid;grid-template-columns:1fr 1fr;gap:15px}.field{display:flex;flex-direction:column;gap:7px}.field.full{grid-column:1/-1}label{font-size:10px;font-weight:800;color:#536b75}input,select,textarea{border:1px solid #dce6e5;border-radius:7px;padding:12px;font-size:12px;outline:none;color:var(--ink);background:#fff;width:100%}input:focus,select:focus,textarea:focus{border-color:var(--teal);box-shadow:0 0 0 3px #16877f13}textarea{min-height:95px;resize:vertical}.form-note{font-size:10px;color:#839198;line-height:1.6;margin-top:10px}
+.faq-grid{display:grid;grid-template-columns:1fr 1fr;gap:13px}.faq-card h3{font-size:15px;margin-bottom:9px}.faq-card p{font-size:12px;line-height:1.8}
+footer{background:#081a2a;color:#b8cbd1;padding:34px 0}.footer-row{display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap}.footer-row .brand{color:#fff}.footer-copy{font-size:10px;color:#91a7b0}.footer-links{display:flex;gap:17px;flex-wrap:wrap;font-size:10px}.footer-links a:hover{color:#fff}
+.reveal{opacity:0;transform:translateY(24px);transition:opacity .7s ease,transform .7s ease}.reveal.visible{opacity:1;transform:none}.progress{position:fixed;top:0;left:0;height:3px;width:0;background:var(--teal2);z-index:100}
+.popup{position:fixed;inset:0;z-index:80;background:#061727a8;backdrop-filter:blur(7px);display:none;align-items:center;justify-content:center;padding:20px}.popup.show{display:flex;animation:fade .3s ease}@keyframes fade{from{opacity:0}to{opacity:1}}.popup-box{position:relative;width:min(480px,100%);background:#fff;padding:34px;border-radius:19px;box-shadow:0 30px 90px #0004;animation:pop .4s ease}@keyframes pop{from{opacity:0;transform:translateY(22px) scale(.96)}to{opacity:1;transform:none}}.popup-box h3{font-size:27px;margin:13px 0}.popup-box p{font-size:12px;margin-bottom:19px}.popup-close{position:absolute;right:13px;top:12px;border:0;border-radius:50%;width:34px;height:34px;background:#edf3f2;font-size:20px;cursor:pointer}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important}.reveal{opacity:1;transform:none}}
+@media(max-width:900px){.navlinks{display:none;position:absolute;top:81px;left:0;right:0;background:#fff;padding:20px 24px;border-bottom:1px solid var(--line);flex-direction:column;align-items:flex-start}.navlinks.open{display:flex}.menu{display:block}.nav-actions .btn{display:none}.hero-grid,.split,.contact-grid{grid-template-columns:1fr;gap:35px}.hero-art{min-height:380px}.grid3{grid-template-columns:repeat(2,1fr)}.cta-inner{align-items:flex-start;flex-direction:column}}
+@media(max-width:580px){.wrap{width:calc(100% - 32px)}header{height:72px}.navlinks{top:71px}.topline .wrap{justify-content:center}.hero{padding:55px 0}.hero-art{min-height:320px}.dashboard{padding:20px}.float-note{left:0;bottom:2%}.grid3,.faq-grid,.fields{grid-template-columns:1fr}.field.full{grid-column:auto}section.section{padding:65px 0}.dark-panel{padding:27px}.ticks{grid-template-columns:1fr}.cta-band{padding:58px 0}.popup-box{padding:28px 22px}.popup-box h3{font-size:23px}}
+
+</style>
+</head>
+<body>
+<div class="progress"></div>
+<div class="topline"><div class="wrap"><span>Dental billing support designed around your practice</span><span><a href="tel:01354757647">Call 01354757647</a> &nbsp; · &nbsp; <a href="mailto:Mustafaawaheed43@gmail.com">Email Clear Claim Dental</a></span></div></div>
+<header><div class="wrap"><nav>
+<a class="brand" href="#home"><span class="brand-mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M7.2 3.5c-2.5 0-4.2 2-4.2 5.2 0 4.2 2.4 11.8 5.2 11.8 1.8 0 1.5-5.4 3.8-5.4s2 5.4 3.8 5.4c2.8 0 5.2-7.6 5.2-11.8 0-3.2-1.7-5.2-4.2-5.2-1.8 0-3.1 1.3-4.8 1.3S9 3.5 7.2 3.5Z"/><path d="M12 1v7m-3.5-3.5h7"/></svg></span><span>CLEAR CLAIM<small>DENTAL BILLING & RCM</small></span></a>
+<div class="navlinks"><a href="#services">Services</a><a href="#about">About</a><a href="#process">How It Works</a><a href="#results">Results</a><a href="#faq">FAQs</a><a href="#contact">Contact</a></div>
+<div class="nav-actions"><a class="btn btn-primary" href="#contact">Get a Consultation ↗</a><button class="menu" aria-label="Toggle navigation">☰</button></div>
+</nav></div></header>
+<main id="home">
+<section class="hero"><div class="wrap hero-grid">
+<div>
+<div class="hero-slide active"><div class="eyebrow">A clearer path to your revenue</div><h1>Less time on billing. <span>More time for patients.</span></h1><p class="lead">Your team should spend more time caring for patients and less time chasing insurance paperwork. Clear Claim Dental provides practical, detail-focused dental revenue cycle support for U.S. practices.</p><div class="hero-buttons"><a class="btn btn-primary" href="#contact">Request a Free Consultation ↗</a><a class="btn btn-light" href="#services">Explore Services</a></div></div>
+<div class="hero-slide"><div class="eyebrow">Claims that keep moving</div><h1>Bring clarity to your <span>claims workflow.</span></h1><p class="lead">From claim preparation and submission to payer follow-up and denial review, build a more consistent process for the work that supports your practice revenue cycle.</p><div class="hero-buttons"><a class="btn btn-primary" href="#services">See Billing Services ↗</a><a class="btn btn-light" href="#contact">Talk With Us</a></div></div>
+<div class="hero-slide"><div class="eyebrow">A partner for your practice</div><h1>More visibility. <span>Less billing stress.</span></h1><p class="lead">Get focused support for insurance verification, A/R follow-up, payment posting and denials — shaped around your office workflow and communication preferences.</p><div class="hero-buttons"><a class="btn btn-primary" href="#contact">Let's Discuss Your Needs ↗</a><a class="btn btn-light" href="#about">Why Clear Claim</a></div></div>
+<div class="dots"><button class="active" aria-label="Slide one"></button><button aria-label="Slide two"></button><button aria-label="Slide three"></button></div>
+<div class="hero-proof"><span class="proof-dot"></span> Dental-focused workflows <b>·</b> Consistent follow-up <b>·</b> Clear communication</div>
+</div>
+<div class="hero-art"><div class="art-glow"></div><div class="dashboard"><div class="dash-head"><span>Revenue cycle workflow</span><span class="status">PROCESS OVERVIEW</span></div><div class="dash-title">A structured approach to billing</div><div class="dash-big">Verify → Submit → Follow up</div><div class="dash-caption">Organized work. Clearer next steps.</div><div class="chart"><i style="height:34%"></i><i style="height:48%"></i><i style="height:43%"></i><i style="height:66%"></i><i style="height:59%"></i><i style="height:81%"></i><i style="height:72%"></i><i style="height:96%"></i></div><div class="dash-foot"><span>VERIFY</span><span>SUBMIT</span><span>TRACK</span><span>RESOLVE</span></div></div><div class="float-note">A more organized billing process<b>One step at a time</b></div></div>
+</div></section>
+<div class="trustbar"><div class="wrap"><span class="trust-label">Support across your billing workflow</span><span class="trust-item">Eligibility & benefits</span><span class="trust-item">Claims & attachments</span><span class="trust-item">Denial follow-up</span><span class="trust-item">Accounts receivable</span></div></div>
+
+<section class="section soft" id="services"><div class="wrap"><div class="section-head"><div class="eyebrow">What we do</div><h2>Dental billing support, from front end to follow-up.</h2><p>Flexible operational support for the everyday work behind a well-managed revenue cycle. Start with one service or discuss support across multiple stages of your billing workflow.</p></div>
+<div class="grid3">
+<article class="service-card reveal"><div class="service-icon">✓</div><h3>Insurance Verification</h3><p>Help your front desk prepare with clearer eligibility and benefit information before patient appointments.</p><ul><li>Eligibility and active coverage checks</li><li>Plan benefits and limitations review</li><li>Frequency and waiting-period checks</li><li>Documentation of verification findings</li></ul></article>
+<article class="service-card reveal"><div class="service-icon">↗</div><h3>Dental Claim Submission</h3><p>Organized claim preparation and submission with attention to payer requirements and supporting details.</p><ul><li>Claim data and field review</li><li>Procedure and provider detail checks</li><li>Attachments and narrative coordination</li><li>Electronic submission and status tracking</li></ul></article>
+<article class="service-card reveal"><div class="service-icon">◎</div><h3>Denial Management</h3><p>Review rejected and denied claims, identify the reason, and coordinate appropriate next steps.</p><ul><li>Rejection and denial reason review</li><li>Payer follow-up and claim correction</li><li>Supporting document coordination</li><li>Resubmission and appeal workflow support</li></ul></article>
+<article class="service-card reveal"><div class="service-icon">$</div><h3>Accounts Receivable</h3><p>Keep outstanding claims visible with structured follow-up and clear notes on unresolved items.</p><ul><li>A/R aging review and prioritization</li><li>Unpaid and underpaid claim follow-up</li><li>Payer calls and status checks</li><li>Follow-up notes and action tracking</li></ul></article>
+<article class="service-card reveal"><div class="service-icon">▤</div><h3>Payment Posting</h3><p>Support accurate posting of insurance payments and adjustments from payer remittance details.</p><ul><li>EOB and ERA review</li><li>Insurance payment posting</li><li>Adjustment and patient responsibility entry</li><li>Discrepancy identification for review</li></ul></article>
+<article class="service-card reveal"><div class="service-icon">✦</div><h3>Practice Workflow Support</h3><p>Billing assistance aligned with your office procedures, systems and communication preferences.</p><ul><li>Agreed task ownership and priorities</li><li>Consistent status communication</li><li>Work queue and documentation routines</li><li>Flexible support scope</li></ul></article>
+</div></div></section>
+
+<section class="section" id="about"><div class="wrap split">
+<div class="dark-panel reveal"><div class="eyebrow" style="color:#7bd4c5">The Clear Claim approach</div><h3>Good billing is built on consistent follow-through.</h3><p>We focus on the details behind each stage of the dental revenue cycle: checking, submitting, tracking, resolving and communicating. Our goal is to become a dependable extension of your administrative workflow.</p><div class="ticks"><span><b>✓</b> Dental-focused workflows</span><span><b>✓</b> Detail-oriented support</span><span><b>✓</b> Clear status updates</span><span><b>✓</b> Flexible collaboration</span></div></div>
+<div class="copy"><div class="eyebrow">Why Clear Claim Dental</div><h2>A practical extension of your front office.</h2><p>Insurance administration can pull valuable time away from patients and practice operations. Clear Claim Dental is designed to support dental teams with dependable billing assistance, thoughtful communication and a process that fits the way your office works.</p><p>We begin by understanding your current billing setup, payer mix, practice management software and the tasks creating the most pressure for your team. From there, we can discuss a clear support scope and communication routine.</p><p>Whether you need help with claim submission, denial follow-up, insurance verification or broader A/R support, let's discuss what would make the biggest difference to your workflow.</p><a class="btn btn-light" href="#contact">Talk With Our Team ↗</a></div>
+</div></section>
+
+<section class="section soft" id="process"><div class="wrap"><div class="section-head"><div class="eyebrow">Simple to get started</div><h2>A straightforward way to work together.</h2><p>Start with a conversation. We will learn how your practice works and discuss a support arrangement that fits your needs.</p></div><div class="grid3">
+<div class="process-card reveal"><span class="num">01 / DISCOVER</span><h3>Tell us about your practice</h3><p>Share your current billing setup, software, payer mix and the tasks you would like support with.</p></div>
+<div class="process-card reveal"><span class="num">02 / ALIGN</span><h3>Define the workflow</h3><p>Discuss responsibilities, communication preferences, access requirements and a practical starting scope.</p></div>
+<div class="process-card reveal"><span class="num">03 / SUPPORT</span><h3>Keep the work moving</h3><p>Establish a consistent routine for billing tasks, follow-up, documentation and updates with your designated contact.</p></div>
+</div></div></section>
+
+<section class="section" id="results"><div class="wrap"><div class="section-head"><div class="eyebrow">Performance & accountability</div><h2>Focus on outcomes you can actually measure.</h2><p>Every practice has a different starting point. We focus on the operational habits that support improvement and recommend reviewing progress against your own baseline data.</p></div>
+<div class="grid3">
+<article class="result-card reveal"><span class="num">01 / CLAIM QUALITY</span><h3>Fewer avoidable claim issues</h3><p>Review claim details, eligibility information, supplied coding data and required attachments before submission.</p><small>Measure with: rejection reasons and first-pass claim trends.</small></article>
+<article class="result-card reveal"><span class="num">02 / A/R FOLLOW-UP</span><h3>More consistent follow-through</h3><p>Use organized work queues and follow-up notes to keep unpaid claims visible and prioritize next actions.</p><small>Measure with: aging buckets and follow-up completion.</small></article>
+<article class="result-card reveal"><span class="num">03 / VISIBILITY</span><h3>Clearer billing status</h3><p>Keep a clearer view of submitted claims, payer responses, denials and unresolved items through regular updates.</p><small>Measure with: claim status and unresolved worklists.</small></article>
+</div>
+<div class="disclaimer"><strong>Transparency matters:</strong> We do not publish invented client testimonials, collection percentages, revenue increases or turnaround guarantees. Verified case studies can be added here when genuine client data and permission are available, including the baseline and measurement period.</div>
+</div></section>
+
+<section class="section soft" id="faq"><div class="wrap"><div class="section-head"><div class="eyebrow">Common questions</div><h2>Questions practice owners often ask.</h2></div><div class="faq-grid">
+<div class="faq-card"><h3>Which practices do you support?</h3><p>Clear Claim Dental is positioned to support U.S. dental practices. During an introductory discussion, we can understand your practice type, size and workflow needs.</p></div>
+<div class="faq-card"><h3>Can we start with one service?</h3><p>Yes. You can discuss a focused need such as claim submission, insurance verification, denial follow-up or A/R support before considering a broader scope.</p></div>
+<div class="faq-card"><h3>Which dental software do you work with?</h3><p>Tell us which practice management system your office uses. We can discuss compatibility, access requirements and the specific tasks involved before agreeing on a workflow.</p></div>
+<div class="faq-card"><h3>How do we get started?</h3><p>Use the inquiry form or contact us by phone or email. We will need to understand your current process and the support you are looking for.</p></div>
+<div class="faq-card"><h3>Do you guarantee collections or results?</h3><p>No fixed collection or revenue result is promised. Outcomes depend on payer rules, claim quality, practice data and other factors outside a billing support provider's control.</p></div>
+<div class="faq-card"><h3>Can I send patient information through this form?</h3><p>No. Please do not submit patient names, dates of birth, insurance IDs, clinical details or other protected health information through this general website form.</p></div>
+</div></div></section>
+
+<section class="cta-band"><div class="wrap cta-inner"><div><h2>Ready to make dental billing feel more manageable?</h2><p>Tell us about your practice and where your team needs support.</p></div><a class="btn btn-primary" href="#contact">Start a Conversation ↗</a></div></section>
+
+<section class="section" id="contact"><div class="wrap contact-grid"><div><div class="eyebrow">Let's connect</div><h2>Tell us what your practice needs.</h2><p>Start a conversation about dental billing support. Share your practice details and the service areas you would like to discuss.</p>
+<div class="contact-links"><a class="contact-link" href="tel:01354757647"><span class="bubble">☎</span><span><small>CALL CLEAR CLAIM DENTAL</small><b>01354757647</b></span></a><a class="contact-link" href="mailto:Mustafaawaheed43@gmail.com"><span class="bubble">✉</span><span><small>EMAIL US</small><b>Mustafaawaheed43@gmail.com</b></span></a></div>
+<p style="margin-top:20px"><strong>Clear Claim Dental</strong><br>Dental Billing & Revenue Cycle Support<br>Serving U.S. dental practices</p>
+</div>
+<form id="inquiryForm"><div class="fields">
+<div class="field"><label for="name">Your name *</label><input id="name" name="name" required placeholder="Full name"></div>
+<div class="field"><label for="practice">Practice name *</label><input id="practice" name="practice" required placeholder="Dental practice"></div>
+<div class="field"><label for="email">Work email *</label><input id="email" name="email" type="email" required placeholder="you@practice.com"></div>
+<div class="field"><label for="phone">Phone number</label><input id="phone" name="phone" placeholder="+1 ..."></div>
+<div class="field full"><label for="service">What support do you need?</label><select id="service" name="service"><option>Dental claim submission</option><option>Insurance verification</option><option>Denial management</option><option>Accounts receivable follow-up</option><option>Payment posting</option><option>Multiple services / ongoing support</option><option>Not sure yet</option></select></div>
+<div class="field full"><label for="message">Tell us a little about your needs</label><textarea id="message" name="message" placeholder="Your current workflow, software and billing challenges..."></textarea></div>
+<div class="field full"><button class="btn btn-primary" type="submit">Prepare Email Inquiry ↗</button><p class="form-note">This form opens a pre-filled email addressed to Clear Claim Dental in the visitor's email application. It does not automatically send or store submissions. Do not include patient health information.</p></div>
+</div></form></div></section>
+</main>
+<footer><div class="wrap footer-row"><a class="brand" href="#home"><span class="brand-mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M7.2 3.5c-2.5 0-4.2 2-4.2 5.2 0 4.2 2.4 11.8 5.2 11.8 1.8 0 1.5-5.4 3.8-5.4s2 5.4 3.8 5.4c2.8 0 5.2-7.6 5.2-11.8 0-3.2-1.7-5.2-4.2-5.2-1.8 0-3.1 1.3-4.8 1.3S9 3.5 7.2 3.5Z"/></svg></span><span>CLEAR CLAIM<small>DENTAL BILLING & RCM</small></span></a><span class="footer-copy">© <span data-year></span> Clear Claim Dental. All rights reserved.</span><div class="footer-links"><a href="#services">Services</a><a href="#results">Results</a><a href="#faq">FAQs</a><a href="tel:01354757647">Call</a><a href="mailto:Mustafaawaheed43@gmail.com">Email</a></div></div></footer>
+<div class="popup" role="dialog" aria-modal="true" aria-labelledby="popupTitle"><div class="popup-box"><button class="popup-close" data-popup-close aria-label="Close">×</button><div class="eyebrow">A better billing workflow starts here</div><h3 id="popupTitle">Could your practice use extra billing support?</h3><p>Tell us where your team needs help. Let's discuss a practical support plan for your dental office.</p><a class="btn btn-primary" data-popup-contact href="#contact">Request a Consultation ↗</a> <button class="btn btn-light" data-popup-close>Maybe Later</button></div></div>
+<script>
+
+const BUSINESS_EMAIL = "Mustafaawaheed43@gmail.com";
+const BUSINESS_PHONE = "01354757647";
+document.querySelectorAll("[data-year]").forEach(el=>el.textContent=new Date().getFullYear());
+const menu=document.querySelector(".menu"), links=document.querySelector(".navlinks");
+if(menu) menu.addEventListener("click",()=>links.classList.toggle("open"));
+document.querySelectorAll(".navlinks a").forEach(a=>a.addEventListener("click",()=>links.classList.remove("open")));
+
+const slides=[...document.querySelectorAll(".hero-slide")], dots=[...document.querySelectorAll(".dots button")];
+let current=0, carouselTimer;
+function showSlide(i){current=i;slides.forEach((s,n)=>s.classList.toggle("active",n===i));dots.forEach((d,n)=>d.classList.toggle("active",n===i));}
+function startCarousel(){if(slides.length<2)return;clearInterval(carouselTimer);carouselTimer=setInterval(()=>showSlide((current+1)%slides.length),5600);}
+dots.forEach((d,i)=>d.addEventListener("click",()=>{showSlide(i);startCarousel();}));startCarousel();
+
+const revealObserver=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add("visible");revealObserver.unobserve(e.target);}}),{threshold:.12});
+document.querySelectorAll(".reveal").forEach(el=>revealObserver.observe(el));
+const progress=document.querySelector(".progress");
+window.addEventListener("scroll",()=>{const max=document.documentElement.scrollHeight-innerHeight;progress.style.width=(max>0?scrollY/max*100:0)+"%";},{passive:true});
+
+const popup=document.querySelector(".popup");
+function closePopup(){popup?.classList.remove("show");try{sessionStorage.setItem("ccd_popup_seen","1")}catch(e){}}
+document.querySelectorAll("[data-popup-close]").forEach(b=>b.addEventListener("click",closePopup));
+popup?.addEventListener("click",e=>{if(e.target===popup)closePopup()});
+document.querySelectorAll("[data-popup-contact]").forEach(a=>a.addEventListener("click",closePopup));
+let seen=false;try{seen=sessionStorage.getItem("ccd_popup_seen")==="1"}catch(e){}
+if(popup&&!seen)setTimeout(()=>popup.classList.add("show"),12000);
+
+const form=document.querySelector("#inquiryForm");
+if(form)form.addEventListener("submit",e=>{
+  e.preventDefault();
+  if(!form.reportValidity())return;
+  const d=new FormData(form);
+  const subject=encodeURIComponent("Dental billing inquiry — "+d.get("practice"));
+  const body=encodeURIComponent(
+`Name: ${d.get("name")}
+Practice: ${d.get("practice")}
+Work email: ${d.get("email")}
+Phone: ${d.get("phone")||"Not provided"}
+Services: ${d.get("service")}
+Message:
+${d.get("message")||"No additional details"}
+
+Please reply to the prospect at the work email above.`
+  );
+  window.location.href=`mailto:${BUSINESS_EMAIL}?subject=${subject}&body=${body}`;
+});
+
+</script>
+</body></html>
